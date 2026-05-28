@@ -1,0 +1,5 @@
+function [value,isterminal,direction] = fuelExhausted(t,S)
+        value = @;%Check for fuel
+        isterminal = 1;%Stop ode45 when event occurs
+        direction = -1;%Detect when fuel decreased to zero
+    end

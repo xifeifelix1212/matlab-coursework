@@ -1,0 +1,13 @@
+function fh = 
+function dy = Reed(t, y)
+
+X = y(1);
+Y = y(2);
+
+dX = m*beta*S*Y - k*S;
+dY = b*Y - beta*S*Y;
+
+dy = [dS;dT]; 
+
+end
+
